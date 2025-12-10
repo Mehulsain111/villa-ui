@@ -1,0 +1,385 @@
+*{
+  transition:  all.5s;
+}
+.font i {
+    display: flex;
+    padding-inline: 20px;
+    font-size: smaller;
+}
+
+body {
+    font-family: sans-serif !important;
+}
+
+.icon {
+    width: 30px !important;
+    height: 30px !important;
+    background-color: #ccc;
+    color: #fff;
+    border-radius: 50%;
+    margin-right: 19px;
+}
+.icon i{
+    color: #fff;
+}
+.icon:hover{
+  background-color: orangered;
+  transition: all .5s;
+}
+
+.visit {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    padding-right: 20px;
+    text-align: center;
+    color: aliceblue;
+    width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+.calender {
+    background-color: orangered;
+    width: 42px;
+    height: 42px;
+    padding-top: 1px;
+    margin-top: 1px;
+    
+    padding-left: 13px;
+    align-items: center;
+    color: aliceblue;
+    border-radius: 50px;
+}
+
+.w-f-content {
+    width: fit-content !important;
+}
+
+.buten {
+    border-radius: 10px;
+}
+.navbar a:hover{
+   color: orangered;
+   transition: all .5s;
+}
+.navbar {
+    font-weight: 400;
+    color: black !important;
+}
+.iconf li {
+    padding-right: 10px !important;
+}
+.fa-instagram{
+    padding-left: 8px !important;
+}
+.fa-icon {
+    padding-top: 7px;
+    padding-left: 7px;
+}
+
+.nav-item {
+    padding-right: 50px;
+}
+
+.buten {
+    border: none;
+    outline: none;
+
+}
+
+.item1 {
+    background-image: url(images/image1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 130vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+.item2 {
+    background-image: url(images/image2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 130vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+.item3 {
+    background-image: url(images/image3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 130vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+.itemtext {
+    margin: 150px;
+    margin-top: 100px;
+}
+
+.back {
+    width: 100%;
+    background-image: url(images/box2in.png);
+    margin-bottom: 10px;
+
+}
+
+@media screen and (max-width:400px) {
+    .carousel-caption h1 {
+        font-size: 20px !important;
+    }
+
+}
+
+.carousel-caption {
+    font-weight: 200px;
+}
+
+.under {
+    background-image: url(images/under.jpg);
+    padding: 70px;
+    background-repeat: no-repeat;
+    padding-bottom: 280px;
+}
+
+.underradius {
+
+    position: absolute;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    top: 1950px;
+
+}
+
+.box {
+    margin-top: 10px;
+    background-color: rgb(235, 193, 178);
+    display: flex;
+    padding-inline: 50px;
+    font-size: 100px !important;
+    padding-block: 20px;
+    box-shadow: 8px 10px #a3a3a3;
+}
+
+.box h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.box p {
+    font-size: medium;
+    padding-left: 20px;
+    font-weight: 500;
+}
+
+.counter {
+    position: relative;
+}
+
+
+
+.contact {
+    margin: auto;
+    background-image: url(images/underin.jpg);
+    border-radius: 20px !important;
+    padding-block: 140px;
+
+    background-repeat: no-repeat;
+}
+
+.ite {
+    width: 50px;
+    background-color: orangered;
+    height: 50px;
+    position: absolute;
+    margin: auto;
+    border-radius: 50% !important;
+    left: 194px !important;
+    top: -10px;
+    margin-bottom: 100px !important;
+}
+
+@media screen and (min-width:310px) and (max-width:321px) {
+    .contact {
+        margin-top: 300px !important;
+        padding: 10px;
+        background-size: cover;
+    }
+    .butun button {
+        margin-block:10px !important ; 
+            
+     }
+    .best-deal {
+        margin: auto;
+       margin-bottom: 80px;
+    }
+    .iframe iframe{
+        width: 250px !important;    
+       
+    }
+   .iframe form{
+    padding: 10px!important;
+    font-size: smaller;
+    width: 100%;
+    margin-top: 60px !important;
+   }
+   .iframe form p{
+    font-size: larger;
+   }
+    .under {
+        padding-bottom: 50px;
+    }
+    .lastbottom{
+        position: relative;
+        top: 400px;
+        
+    }
+    .lastone{
+       position: relative;
+       top: 400px;
+    }
+}
+@media screen and (max-width:320px) {
+
+    .counter {
+        padding-bottom: 100px;
+        width: 100%;
+    }
+}
+
+@media screen and(min-width:300px) {
+    
+}
+.box{
+    padding-bottom: 100px;
+}
+.play {
+    background-color: #fff;
+    color: orangered !important;
+    padding: 20px;
+    border-radius: 50%;
+    padding-inline: 25px;
+    cursor: pointer;
+}
+
+.playbg {
+    background-color: rgba(255, 79, 15, 0.464);
+    margin: auto;
+    width: 100px;
+    padding-block: 30px;
+    border-radius: 50%;
+    padding-block: 36px;
+}
+
+.count-number {
+    color: orangered;
+    font-weight: bold;
+}
+
+.topp {
+    margin-top: 300px !important;
+    margin-bottom: 100px;
+}
+.butun{
+   
+padding-inline: 14px;
+}
+.butunn button{
+    margin-left: 19px !important;
+}
+.best-deal h1{
+    font-size: 50px;
+    font-weight: bold;
+}
+.best-deal p{
+    color: palevioletred;
+    font-weight: bold;
+}
+.container .nav .nav-link{
+    color: #fff;
+    background-color: #000;
+    /* padding-inline: 17px;
+    padding-block: 10px; */
+    margin: 1;
+    font-size: large;
+}
+.container .nav .active {
+    color: #fff !important;
+    background-color: orangered !important;
+
+}
+.avisit{
+    border-radius: 30px;
+    padding: 7px;
+    padding-inline: 30px;
+    border: none;
+    color: aliceblue;
+    background-color:#000 ;
+    font-weight:600;
+    margin-block: 50px;
+}
+.avisit:hover{
+    background-color: orangered;
+    color: aliceblue;
+    transition: all .5s;
+}
+.map{
+    background-image: url(images/under.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-bottom: 250px;
+}
+.iframe{
+    position: absolute;
+    border-radius: 15px;
+}
+iframe{
+    border-radius: 20px;
+}
+
+form{
+    margin-left: 50px;
+    border-radius: 20px;
+    background-color: rgb(117, 168, 213);
+    padding: 30px;
+}
+input{
+    border-radius: 11px;
+    border: none;
+    outline: none;
+    margin-bottom: 30px !important;
+    border-bottom:1px solid black ;
+    
+}
+textarea{
+    border-radius: 8px;
+}
+
+.aavisit{
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    color: aliceblue;
+    background-color:#000 ;
+    font-weight:600;
+    margin-top: 10px;
+}
+.aavisit:hover{
+    background-color: orangered;
+    color: aliceblue;
+    transition: all .5s;
+}
+.lastbottom{
+    margin-top: 340px !important;
+}
+.lastone{
+    background-color: rgb(34, 30, 30);
+    color: aliceblue;
+    padding-block: 40px;
+}
